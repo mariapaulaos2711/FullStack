@@ -219,3 +219,5 @@ http://localhost:3000
 ---
 
 **Projeto desenvolvido como atividade prática de Desenvolvimento Fullstack.**
+
+![Teste](Prints/Prints%20Aquisições/Atualizar.png)
