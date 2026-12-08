@@ -151,35 +151,37 @@ http://localhost:3000
 
 ## Evidências do projeto
 
+
 ### 1. Requisições realizadas no Insomnia
 
-**Atualizar produto**
-
-![Atualizar](Prints/Prints%20Aquisições/Atualizar.png)
-
-**Buscar usuários**
-
-![Buscar usuários](Prints/Prints%20Aquisições/Buscar%20Usuários.png)
-
-**Buscar produto por ID**
-
-![BuscarPorID](Prints/Prints%20Aquisições/BuscarPorID.png)
-
-**Cadastrar usuários**
-
-![Cadastrar usuários](Prints/Prints%20Aquisições/Cadastrar%20Usuários.png)
-
-**Criar produto**
+**1. Criar produto**
 
 ![Criar](Prints/Prints%20Aquisições/Criar.png)
 
-**Excluir produto**
+**2. Listar produtos**
+
+![Listar](Prints/Prints%20Aquisições/Listar.png)
+
+**3. Buscar produto por ID**
+
+![BuscarPorID](Prints/Prints%20Aquisições/BuscarPorID.png)
+
+**4. Atualizar produto**
+
+![Atualizar](Prints/Prints%20Aquisições/Atualizar.png)
+
+**5. Excluir produto**
 
 ![Excluir](Prints/Prints%20Aquisições/Excluir.png)
 
-**Listar produtos**
+**6. Cadastrar usuários**
 
-![Listar](Prints/Prints%20Aquisições/Listar.png)
+![Cadastrar usuários](Prints/Prints%20Aquisições/Cadastrar%20Usuários.png)
+
+**7. Buscar usuários**
+
+![Buscar usuários](Prints/Prints%20Aquisições/Buscar%20Usuários.png)
+
 
 ### 2. Telas do sistema
 
