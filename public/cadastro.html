@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Usuário</title>
+    <link rel="stylesheet" href="css/cadastro.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <section class="cadastro">
+
+            <h1>Criar conta</h1>
+            <p class="subtitulo">Preencha os campos para realizar seu cadastro.</p>
+
+            <form id="formCadastro">
+
+                <div class="campo">
+                    <label for="nome">Nome</label>
+                    <input
+                        type="text"
+                        id="nome"
+                        placeholder="Digite seu nome completo"
+                        required
+                    >
+                </div>
+
+                <div class="campo">
+                    <label for="email">E-mail</label>
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Digite seu e-mail"
+                        required
+                    >
+                </div>
+
+                <div class="campo">
+                    <label for="senha">Senha</label>
+                    <input
+                        type="password"
+                        id="senha"
+                        placeholder="Digite sua senha"
+                        required
+                    >
+                </div>
+
+                <div class="campo">
+                    <label for="confirmarSenha">Confirmar senha</label>
+                    <input
+                        type="password"
+                        id="confirmarSenha"
+                        placeholder="Confirme sua senha"
+                        required
+                    >
+                </div>
+
+                <p id="mensagem"></p>
+
+                <button type="submit" id="btnCadastrar">
+                    Cadastrar
+                </button>
+
+            </form>
+
+            <p class="login">
+                Já possui uma conta?
+                <a href="login.html">Faça login</a>
+            </p>
+
+        </section>
+
+    </main>
+
+    <script src="js/cadastro.js"></script>
+
+</body>
+</html>
