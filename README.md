@@ -1,4 +1,3 @@
-
 # Fullstack - Sistema de Produtos e Usuários
 
 ## Sobre o projeto
@@ -61,7 +60,7 @@ fullstack/
 ├── utils/
 │   └── cripto.js
 │
-├── prints/
+├── Prints/
 │   ├── Prints Aquisições/
 │   ├── Telas/
 │   ├── Validação/
@@ -156,68 +155,66 @@ http://localhost:3000
 
 **Atualizar produto**
 
-![Atualizar](<prints/Prints Aquisições/Atualizar.png>)
+![Atualizar](Prints/Prints%20Aquisições/Atualizar.png)
 
 **Buscar usuários**
 
-![Buscar usuários](<prints/Prints Aquisições/Buscar Usuários.png>)
+![Buscar usuários](Prints/Prints%20Aquisições/Buscar%20Usuários.png)
 
 **Buscar produto por ID**
 
-![BuscarPorID](<prints/Prints Aquisições/BuscarPorID.png>)
+![BuscarPorID](Prints/Prints%20Aquisições/BuscarPorID.png)
 
 **Cadastrar usuários**
 
-![Cadastrar usuários](<prints/Prints Aquisições/Cadastrar Usuários.png>)
+![Cadastrar usuários](Prints/Prints%20Aquisições/Cadastrar%20Usuários.png)
 
 **Criar produto**
 
-![Criar](<prints/Prints Aquisições/Criar.png>)
+![Criar](Prints/Prints%20Aquisições/Criar.png)
 
 **Excluir produto**
 
-![Excluir](<prints/Prints Aquisições/Excluir.png>)
+![Excluir](Prints/Prints%20Aquisições/Excluir.png)
 
 **Listar produtos**
 
-![Listar](<prints/Prints Aquisições/Listar.png>)
+![Listar](Prints/Prints%20Aquisições/Listar.png)
 
 ### 2. Telas do sistema
 
 **Cadastro**
 
-![Cadastro](<prints/Telas/Cadastro.png>)
+![Cadastro](Prints/Telas/Cadastro.png)
 
 **Criar conta**
 
-![Criar conta](<prints/Telas/Criar conta.png>)
+![Criar conta](Prints/Telas/Criar%20conta.png)
 
 **Tela de produtos**
 
-![Tela de Produtos](<prints/Telas/Tela De Produtos.png>)
+![Tela de Produtos](Prints/Telas/Tela%20De%20Produtos.png)
 
 ### 3. Validações do sistema
 
 **Preencher campo**
 
-![Preencher campo](<prints/Validação/Preencher campo.png>)
+![Preencher campo](Prints/Validação/Preencher%20campo.png)
 
 **Usuário ou senha incorretos**
 
-![Usuário ou senha incorretos](<prints/Validação/Usuário ou senha incorretos.png>)
+![Usuário ou senha incorretos](Prints/Validação/Usuário%20ou%20senha%20incorretos.png)
 
 ### 4. Banco de dados
 
 **Tabela de produtos**
 
-![Tabela Produtos](<prints/Banco de dados/Tabela Produtos.png>)
+![Tabela Produtos](Prints/Banco%20de%20dados/Tabela%20Produtos.png)
 
 **Tabela de usuários**
 
-![Tabela Usuarios](<prints/Banco de dados/Tabela Usuarios.png>)
+![Tabela Usuarios](Prints/Banco%20de%20dados/Tabela%20Usuarios.png)
 
 ---
 
 **Projeto desenvolvido como atividade prática de Desenvolvimento Fullstack.**
-
-![Teste](Prints/Prints%20Aquisições/Atualizar.png)
